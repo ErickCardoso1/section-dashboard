@@ -1009,7 +1009,7 @@ body {
   height: 2.5em;
 }
 /* Cores por tipo de período (barras, legenda e próximas saídas) */
-.part-single {
+.part-unique {
   --part: #6798ff;
 }
 .part-p1 {
