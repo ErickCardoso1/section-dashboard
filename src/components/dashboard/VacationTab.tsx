@@ -200,7 +200,7 @@ function AwayToday({ roster, today }: { roster: DashboardData["roster"]; today: 
         <div className="away-list">
           {groups.length === 0 && <p className="empty">Ninguém fora hoje. O Departamento está completo.</p>}
           {groups.map((g) => (
-            <div key={g.id} className={`away-group tipo-${g.id}`}>
+            <div key={g.id} className={`away-group type-${g.id}`}>
               <h3 className="away-group-head eyebrow">
                 <span className="panel-brand" aria-hidden />
                 {g.label}
@@ -319,7 +319,7 @@ function Timeline({ vacations, today }: { vacations: DashboardData["vacations"];
           </div>
           <div className="timeline-body">
             {/* Divisões dos meses e a linha de hoje ficam fixas enquanto as linhas rolam */}
-            <div style={{ position: "absolute", top: 0, bottom: 0, right: 0, left: "calc(var(--col-nome) + 1em)" }}>
+            <div style={{ position: "absolute", top: 0, bottom: 0, right: 0, left: "calc(var(--col-name) + 1em)" }}>
               {months.slice(1).map((m) => (
                 <div key={m.offset} className="timeline-divider" style={{ left: pct(m.offset) }} />
               ))}

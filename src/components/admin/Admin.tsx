@@ -408,7 +408,7 @@ function Content({ section }: { section: SectionId }) {
                 <div className="font-medium">
                   <span
                     className={`mr-2 inline-block rounded border px-1.5 py-0.5 align-middle font-mono text-[10px] uppercase tracking-[0.08em] type-${String(r.type)}`}
-                    style={{ color: "var(--tipo)", borderColor: "color-mix(in srgb, var(--tipo) 50%, transparent)" }}
+                    style={{ color: "var(--type)", borderColor: "color-mix(in srgb, var(--type) 50%, transparent)" }}
                   >
                     {type?.label ?? String(r.type)}
                   </span>

@@ -22,7 +22,7 @@ export function NoticeBoardTab({ notices, secondsPerNotice }: { notices: Notice[
 
   return (
     <div className="board">
-      <div key={`rotulo-${current.id}-${cycle}`} className="slide-label">
+      <div key={`label-${current.id}-${cycle}`} className="slide-label">
         {current.priority === "important" && (
           <span className="badge-important">
             <span className="dot live" aria-hidden />
