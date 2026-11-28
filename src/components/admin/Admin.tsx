@@ -44,7 +44,7 @@ function Login({ onLogin }: { onLogin: () => void }) {
       <form onSubmit={login} className="w-full max-w-sm space-y-6 rounded-xl border border-line bg-surface/95 p-6 sm:p-8">
         <div className="flex items-center gap-4 border-b border-line pb-6">
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src="/logo.svg" alt="" className="h-14 w-auto" />
+          <img src="/logo.png" alt="" className="h-14 w-auto" />
           <div className="min-w-0 border-l border-line-2 pl-4">
             <div className="font-mono text-[11px] uppercase tracking-[0.08em] text-fog">Seção de Pessoal</div>
             <h1 className="mt-1.5 text-xl font-semibold tracking-[-0.02em] text-snow">Administração do painel</h1>
@@ -510,7 +510,7 @@ export function Admin() {
       <aside className="flex flex-col border-b border-line bg-canvas/90 p-4 backdrop-blur md:sticky md:top-0 md:h-dvh md:border-r md:border-b-0 md:p-5">
         <div className="flex items-center gap-3 md:mb-8">
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src="/logo.svg" alt="" className="h-10 w-auto md:h-11" />
+          <img src="/logo.png" alt="" className="h-10 w-auto md:h-11" />
           <div className="min-w-0 border-l border-line-2 pl-3 leading-tight">
             <div className="text-lg font-semibold tracking-[-0.02em] text-snow">Painel da Seção</div>
             <div className="mt-1 font-mono text-[10px] uppercase tracking-[0.08em] text-fog">Administração</div>

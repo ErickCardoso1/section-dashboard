@@ -121,7 +121,7 @@ export function TvDashboard() {
       <header className="tv-top">
         <div className="brand">
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src="/logo.svg" alt="Logotipo" />
+          <img src="/logo.png" alt="Umbra" />
           <div className="brand-text">
             <div className="brand-title">{data?.config.title ?? "Painel"}</div>
             <div className="brand-sub eyebrow">{data?.config.subtitle ?? "Seção de Pessoal"}</div>
