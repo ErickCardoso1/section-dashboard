@@ -1,0 +1,11 @@
+node_modules/
+.next/
+out/
+next-env.d.ts
+*.tsbuildinfo
+
+# Dados locais e segredos: nunca vão para o GitHub
+.env*
+!.env.example
+data/
+backups/
