@@ -10,13 +10,14 @@ export const COLOR_STATUS: Record<string, string> = {
   absent: "var(--color-danger)",
 };
 
-function initial(name: string): string {
-  return name
-    .split(/\s+/)
-    .filter(Boolean)
-    .slice(0, 2)
-    .map((p) => p[0]?.toUpperCase())
-    .join("");
+/** Silhueta genérica, usada quando a chefia ainda não tem foto cadastrada. */
+function AvatarPlaceholder() {
+  return (
+    <svg className="avatar" viewBox="0 0 64 64" role="img" aria-label="Sem foto">
+      <circle cx="32" cy="24" r="11" fill="currentColor" />
+      <path d="M10 60c0-12.2 9.8-20 22-20s22 7.8 22 20z" fill="currentColor" />
+    </svg>
+  );
 }
 
 function ChiefCard({ chief, onChangeStatus }: { chief: DashboardData["chief"]; onChangeStatus: () => void }) {
@@ -42,7 +43,7 @@ function ChiefCard({ chief, onChangeStatus }: { chief: DashboardData["chief"]; o
               // eslint-disable-next-line @next/next/no-img-element
               <img src={chief.photo} alt={`Foto de ${chief.rank} ${chief.name}`} />
             ) : (
-              <span className="initial">{initial(chief.name) || "?"}</span>
+              <AvatarPlaceholder />
             )}
           </div>
         </button>

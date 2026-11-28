@@ -2,7 +2,7 @@
 
 Painel de avisos para a TV de uma seção de pessoal. A tela alterna sozinha entre o dia a dia da chefia, a situação do efetivo (férias e afastamentos) e um mural de avisos, e uma área administrativa protegida por senha cuida dos dados.
 
-**Demonstração:** _(coloque aqui o link do deploy)_ · área `/admin`, senha `demo`. Os dados são inventados e voltam ao início a cada 6 horas.
+**Demonstração:** https://section-dashboard-wwuw.onrender.com · área [`/admin`](https://section-dashboard-wwuw.onrender.com/admin), senha `demo`. Os dados são inventados e voltam ao início a cada 6 horas. O servidor gratuito dorme quando fica sem acesso, então o primeiro carregamento pode levar cerca de um minuto.
 
 <!-- Adicione prints em docs/ e referencie aqui. -->
 
@@ -92,4 +92,4 @@ drizzle/                  migrações do banco
 
 ## Licença
 
-Defina a licença antes de publicar (por exemplo MIT).
+[MIT](LICENSE)
